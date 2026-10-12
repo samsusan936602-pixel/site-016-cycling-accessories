@@ -1,0 +1,72 @@
+Fetching Quad Lock...
+  Quad Lock p1: +234 (store total: 234)
+  Quad Lock: 234 products total
+  Saved 234 total products
+Fetching Rokform...
+  Rokform p1: +177 (store total: 177)
+  Rokform: 177 products total
+  Saved 411 total products
+Fetching Peak Design...
+  Peak Design p1: +247 (store total: 247)
+  Peak Design: 247 products total
+  Saved 658 total products
+Fetching LiteLok...
+  LiteLok p1: +63 (store total: 63)
+  LiteLok: 63 products total
+  Saved 721 total products
+Fetching Seatylock...
+  Seatylock p1: +90 (store total: 90)
+  Seatylock: 90 products total
+  Saved 811 total products
+Fetching Restrap...
+  Restrap p1: +128 (store total: 128)
+  Restrap: 128 products total
+  Saved 939 total products
+Fetching Silca...
+  Silca p1: +168 (store total: 168)
+  Silca: 168 products total
+  Saved 1107 total products
+Fetching Cycplus...
+  Cycplus p1: +40 (store total: 40)
+  Cycplus: 40 products total
+  Saved 1147 total products
+Fetching Crankbrothers...
+  Crankbrothers p1: +250 (store total: 250)
+  Crankbrothers p2: +44 (store total: 294)
+  Crankbrothers: 294 products total
+  Saved 1441 total products
+Fetching Wolf Tooth...
+  Wolf Tooth p1: +250 (store total: 250)
+  Wolf Tooth p2: +119 (store total: 369)
+  Wolf Tooth: 369 products total
+  Saved 1810 total products
+Fetching Muc-Off...
+  Muc-Off p1: +250 (store total: 250)
+  Muc-Off p2: +196 (store total: 446)
+  Muc-Off: 446 products total
+  Saved 2256 total products
+Fetching Invisiframe...
+  Invisiframe p1: +250 (store total: 250)
+  Invisiframe p2: +250 (store total: 500)
+  Invisiframe p3: +250 (store total: 750)
+  Invisiframe: 750 products total
+  Saved 3006 total products
+Fetching GripGrab...
+  GripGrab p1: +187 (store total: 187)
+  GripGrab: 187 products total
+  Saved 3193 total products
+
+=== Total: 3193 raw products ===
+  quadlockcase.com: 234
+  rokform.com: 177
+  peakdesign.com: 247
+  litelok.com: 63
+  seatylock.com: 90
+  restrap.com: 128
+  silca.cc: 168
+  cycplus.com: 40
+  crankbrothers.com: 294
+  wolftoothcomponents.com: 369
+  muc-off.com: 446
+  invisiframe.co.uk: 750
+  gripgrab.com: 187

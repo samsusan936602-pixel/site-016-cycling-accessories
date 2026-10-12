@@ -1,0 +1,187 @@
+{
+  "site": "SITE-016",
+  "base": "http://127.0.0.1:3216",
+  "checks": [
+    {
+      "name": "route /",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /shop",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /cart",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /checkout",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /about",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /contact",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /faq",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /login",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /register",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /account",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /shipping",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /privacy",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /terms",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /returns",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /refund",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /warranty",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /accessibility",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "route /cookie-policy",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "api categories count",
+      "pass": true,
+      "detail": "expected 6, got 6"
+    },
+    {
+      "name": "api products returns list",
+      "pass": true,
+      "detail": "180 products"
+    },
+    {
+      "name": "all products map to known category",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "category mounts-accessories count",
+      "pass": true,
+      "detail": "expected 30, got 30"
+    },
+    {
+      "name": "category bike-locks count",
+      "pass": true,
+      "detail": "expected 30, got 30"
+    },
+    {
+      "name": "category bike-bags count",
+      "pass": true,
+      "detail": "expected 30, got 30"
+    },
+    {
+      "name": "category pumps-tools count",
+      "pass": true,
+      "detail": "expected 30, got 30"
+    },
+    {
+      "name": "category care-maintenance count",
+      "pass": true,
+      "detail": "expected 30, got 30"
+    },
+    {
+      "name": "category components-bits count",
+      "pass": true,
+      "detail": "expected 30, got 30"
+    },
+    {
+      "name": "product 404 probe",
+      "pass": true,
+      "detail": "status 404"
+    }
+  ],
+  "failures": [],
+  "contract": {
+    "siteId": "SITE-016",
+    "category": "site-016-cycling-accessories",
+    "baseUrl": "http://127.0.0.1:3216",
+    "domain": "chainlinesupply.com",
+    "routes": {
+      "required": [
+        "/",
+        "/shop",
+        "/cart",
+        "/checkout",
+        "/about",
+        "/contact",
+        "/faq",
+        "/login",
+        "/register",
+        "/account"
+      ],
+      "policy": [
+        "/shipping",
+        "/privacy",
+        "/terms",
+        "/returns",
+        "/refund",
+        "/warranty",
+        "/accessibility",
+        "/cookie-policy"
+      ]
+    },
+    "api": {
+      "products": "/api/products",
+      "categories": "/api/categories",
+      "product404Probe": "/api/products?id=__missing__"
+    },
+    "catalog": {
+      "categoryCount": 6,
+      "productsPerCategory": 30,
+      "totalProducts": 180
+    }
+  }
+}

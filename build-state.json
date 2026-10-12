@@ -1,0 +1,83 @@
+{
+  "siteId": "SITE-016",
+  "category": "cycling-accessories",
+  "port": 3216,
+  "currentPhase": "READY_FOR_DEPLOY",
+  "phases": {
+    "PLANNING": {
+      "status": "completed",
+      "startedAt": "2026-09-24T06:18:10.224Z",
+      "completedAt": "2026-09-24T06:18:10.224Z",
+      "outputs": [
+        "imported by reconcile-ledgers.mjs on 2026-09-24T06:18:10.224Z"
+      ],
+      "error": null,
+      "retryCount": 0
+    },
+    "DESIGN_GENERATING": {
+      "status": "completed",
+      "startedAt": "2026-09-24T06:18:10.224Z",
+      "completedAt": "2026-09-24T06:18:10.224Z",
+      "outputs": [
+        "imported by reconcile-ledgers.mjs on 2026-09-24T06:18:10.224Z"
+      ],
+      "error": null,
+      "retryCount": 0
+    },
+    "DESIGN_READY": {
+      "status": "completed",
+      "startedAt": "2026-09-24T06:18:10.224Z",
+      "completedAt": "2026-09-24T06:18:10.224Z",
+      "outputs": [
+        "imported by reconcile-ledgers.mjs on 2026-09-24T06:18:10.224Z"
+      ],
+      "error": null,
+      "retryCount": 0
+    },
+    "PRODUCT_SOURCING": {
+      "status": "completed",
+      "startedAt": "2026-09-24T06:18:10.224Z",
+      "completedAt": "2026-09-24T06:18:10.224Z",
+      "outputs": [
+        "imported by reconcile-ledgers.mjs on 2026-09-24T06:18:10.224Z"
+      ],
+      "error": null,
+      "retryCount": 0
+    },
+    "BUILDING": {
+      "status": "completed",
+      "startedAt": "2026-09-24T06:18:10.224Z",
+      "completedAt": "2026-09-24T06:18:10.224Z",
+      "outputs": [
+        "imported by reconcile-ledgers.mjs on 2026-09-24T06:18:10.224Z"
+      ],
+      "error": null,
+      "retryCount": 0
+    },
+    "SELF_REVIEW": {
+      "status": "completed",
+      "startedAt": "2026-09-24T06:18:10.224Z",
+      "completedAt": "2026-09-24T06:18:10.224Z",
+      "outputs": [
+        "imported by reconcile-ledgers.mjs on 2026-09-24T06:18:10.224Z"
+      ],
+      "error": null,
+      "retryCount": 0
+    },
+    "READY_FOR_DEPLOY": {
+      "status": "completed",
+      "startedAt": "2026-09-24T06:18:10.224Z",
+      "completedAt": "2026-09-24T06:18:10.224Z",
+      "outputs": [
+        "imported by reconcile-ledgers.mjs on 2026-09-24T06:18:10.224Z"
+      ],
+      "error": null,
+      "retryCount": 0
+    }
+  },
+  "artifacts": {},
+  "lastHeartbeat": "2026-09-24T06:18:10.224Z",
+  "retryCount": 0,
+  "createdAt": "2026-09-24T06:18:10.224Z",
+  "importedBy": "reconcile-ledgers.mjs"
+}

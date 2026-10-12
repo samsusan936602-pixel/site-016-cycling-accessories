@@ -1,0 +1,13 @@
+Total: 1150 images (concurrency 12, retries 3)
+120/1150 ok=120 skip=0 fail=0
+240/1150 ok=240 skip=0 fail=0
+360/1150 ok=360 skip=0 fail=0
+480/1150 ok=480 skip=0 fail=0
+600/1150 ok=600 skip=0 fail=0
+720/1150 ok=720 skip=0 fail=0
+840/1150 ok=840 skip=0 fail=0
+960/1150 ok=960 skip=0 fail=0
+1080/1150 ok=1080 skip=0 fail=0
+1150/1150 ok=1150 skip=0 fail=0
+
+OK=1150 Skip=0 Fail=0
